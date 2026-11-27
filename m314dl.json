@@ -1,19 +1,19 @@
 {
-    "version": "0.3.19",
+    "version": "0.3.18",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/m314dev/m314dl/releases/download/v0.3.19/m314dl_0.3.19_windows_amd64.zip",
+            "url": "https://github.com/m314dev/m314dl/releases/download/v0.3.18/m314dl_0.3.18_windows_amd64.zip",
             "bin": [
                 "m314dl.exe"
             ],
-            "hash": "debab3cff516ccdda4129ed034ad988a509eae03a5b6fd8156ee20abe2ee1447"
+            "hash": "06cd4daba342a529ba002560c452881d940712e34573cb0bab210a318343ad87"
         },
         "arm64": {
-            "url": "https://github.com/m314dev/m314dl/releases/download/v0.3.19/m314dl_0.3.19_windows_arm64.zip",
+            "url": "https://github.com/m314dev/m314dl/releases/download/v0.3.18/m314dl_0.3.18_windows_arm64.zip",
             "bin": [
                 "m314dl.exe"
             ],
-            "hash": "620113b558239ca4611859758e8da3289caed0c77a77cf34b9701cd116987610"
+            "hash": "c0725ff64b62e14e8c8f93cfeba5777559ae6d07df6c8c4bfe83461a0a007d1a"
         }
     },
     "homepage": "https://m314.dev",
